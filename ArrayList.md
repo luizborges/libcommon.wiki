@@ -1,4 +1,10 @@
-Functions:
+
+
+# Types:
+
+* `arrayList_t` :
+
+# Functions:
 
 * `arrayList *ArrayList_New();` :
 * `arrayList *ArrayList_Get(const arrayList_t list, const int pos);` : Get the value of list in that position.
